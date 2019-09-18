@@ -16,7 +16,8 @@ General information about project.
           "shapefile": "nddp-1.geojson"
         }
       ]
-    }
+    },
+    ...
   ]
 }
 ```
@@ -41,7 +42,8 @@ index.json
        "name": "Aucune",
        "erosionNA": false,
        "floodingNA": false
-     }
+     },
+    ...
    ],
    "erosionGeo": [
      {
@@ -51,7 +53,8 @@ index.json
        "erosionScenario": "low",
        // This is in the folder for the cell
        "file": "erosion-2040-aucune-low.geojson"
-     }
+     },
+    ...
    ],
    "floodingGeo": [
     {
@@ -63,7 +66,8 @@ index.json
       "floodingScenario": "low",
       // This is in the folder for the cell
       "file": "flooding-2040-aucune-low.geojson"
-    }
+    },
+    ...
   ],
   "damageGeo": [
     {
@@ -73,7 +77,8 @@ index.json
       "floodingScenario": "low",
       // This is in the folder for the cell
       "file": "damage-2040-aucune-low-low.geojson"
-    }
+    },
+    ...
   ]
 }
 ```
