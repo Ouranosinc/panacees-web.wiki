@@ -8,12 +8,12 @@ General information about project.
     {
       "id": "nddp",
       "name": "Notre Dame...",
-      "shapefile": "nddp.geojson",
+      "geo": "nddp.geojson",
       "cells": [
         {
           "id": "nddp-1",
           "name": "Section 1",
-          "shapefile": "nddp-1.geojson"
+          "geo": "nddp-1.geojson"
         }
       ]
     },
