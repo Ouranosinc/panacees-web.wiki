@@ -22,8 +22,8 @@ General information about project.
 }
 ```
 
-For each hydrosedimentary cell in its own folder:
-cell.json
+## For each hydrosedimentary cell
+In its own folder, `cells/<cell id>/<password>/cell.json`
 
 ```
 {
