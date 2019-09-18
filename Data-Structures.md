@@ -23,9 +23,9 @@ General information about project.
 ```
 
 For each hydrosedimentary cell in its own folder:
-```
-index.json
+cell.json
 
+```
 {
   "bounds": { 
     "n": 43.455,
